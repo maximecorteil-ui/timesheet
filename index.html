@@ -14,7 +14,7 @@ body{font-family:'Sora',sans-serif;background:var(--bg);color:var(--text);min-he
 .logo{font-family:'JetBrains Mono',monospace;font-size:14px;color:white}
 .logo em{color:var(--lime);font-style:normal}
 .top-btns{display:flex;gap:6px}
-.tbtn{background:#2a2a2a;border:none;color:#bbb;border-radius:8px;padding:6px 12px;font-family:'Sora',sans-serif;font-size:12px;cursor:pointer}
+.tbtn{white-space:nowrap;background:#2a2a2a;border:none;color:#bbb;border-radius:8px;padding:6px 12px;font-family:'Sora',sans-serif;font-size:12px;cursor:pointer}
 .tbtn:active{opacity:.75}
 .week-row{display:flex;align-items:center;gap:8px}
 .app-ver{font-size:9px;color:#666;font-weight:400;margin-left:4px;letter-spacing:0}
@@ -239,6 +239,63 @@ tr.entity-row:hover td{background:#333}
 .token-box button{flex:1;padding:12px;border-radius:10px;border:none;font-family:'Sora',sans-serif;font-size:13px;font-weight:600;cursor:pointer}
 .token-box .btn-save{background:#b8f03a;color:#1a1a1a}
 .token-box .btn-skip{background:#f0ede8;color:#888}
+/* ── Export sheet ── */
+.exp-sub{font-size:12px;color:#888;margin:-8px 0 12px}
+.exp-btn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fafaf8;border:1.5px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:8px;font-family:'Sora',sans-serif;cursor:pointer;color:var(--text)}
+.exp-btn:active{background:#f0ede8}
+.exp-btn .exp-ico{font-size:20px;width:28px;text-align:center}
+.exp-btn strong{display:block;font-size:14px;font-weight:600}
+.exp-btn small{display:block;font-size:11.5px;color:#999;margin-top:2px}
+.exp-sep{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:#aaa;margin:14px 0 8px}
+/* ── Page Analyse ── */
+.stats-page{position:fixed;inset:0;background:var(--bg);z-index:150;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.stats-page.open{display:block}
+.st-top{background:var(--dark);padding:12px 14px 10px;position:sticky;top:0;z-index:5}
+.st-r1{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.st-title{font-family:'JetBrains Mono',monospace;font-size:14px;color:white}
+.st-title em{color:var(--lime);font-style:normal}
+.st-chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+.st-chips::-webkit-scrollbar{display:none}
+.st-chip{flex-shrink:0;background:#2a2a2a;border:none;color:#bbb;border-radius:20px;padding:6px 12px;font-family:'Sora',sans-serif;font-size:12px;cursor:pointer;white-space:nowrap}
+.st-chip.on{background:var(--lime);color:#1a1a1a;font-weight:600}
+.st-dates{display:flex;align-items:center;gap:6px;margin:8px 0;color:#777;font-size:12px}
+.st-dates input{flex:1;min-width:0;background:#262626;border:1.5px solid #333;border-radius:8px;padding:6px 8px;color:#eee;font-family:'Sora',sans-serif;font-size:12px;color-scheme:dark}
+.st-body{padding:14px 12px 40px;max-width:980px;margin:0 auto}
+.st-kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:14px}
+@media(min-width:720px){.st-kpis{grid-template-columns:repeat(4,1fr)}}
+.st-kpi{background:white;border-radius:14px;padding:12px 14px;border:1px solid var(--border)}
+.st-kpi .k-l{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;color:#aaa}
+.st-kpi .k-v{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:500;margin:4px 0 2px;color:var(--text)}
+.st-kpi .k-v small{font-size:13px;color:#999;margin-left:2px}
+.st-kpi .k-s{font-size:11px;color:#888;line-height:1.4}
+.st-card{background:white;border-radius:14px;padding:14px;border:1px solid var(--border);margin-bottom:14px}
+.st-card h3{font-size:13px;font-weight:600;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.st-card h3 .h-note{font-size:11px;font-weight:400;color:#aaa}
+.st-svg{width:100%;height:auto;display:block}
+.st-tbl{width:100%;min-width:0;border-collapse:collapse;font-size:12.5px;table-layout:auto}
+.st-tbl thead th{position:static;background:none;border-right:none;font-family:'Sora',sans-serif}
+.st-tbl thead th:first-child{padding-left:6px;color:#aaa;border-right:none}
+.st-tbl th{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:#aaa;text-align:right;padding:6px 6px;border-bottom:1px solid var(--border);white-space:nowrap}
+.st-tbl th:first-child{text-align:left}
+.st-tbl td{padding:8px 6px;border-bottom:1px solid #f2f0ea;text-align:right;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.st-tbl td:first-child{text-align:left;font-family:'Sora',sans-serif;font-size:12.5px;white-space:normal}
+.st-tbl tr.ent td{background:#f7f5f0;font-weight:600}
+.st-tbl tr.co td:first-child{padding-left:14px;cursor:pointer}
+.st-tbl tr.sub td{color:#888;font-size:11px}
+.st-tbl tr.sub td:first-child{padding-left:30px;font-size:11.5px}
+.st-tbl tr.tot td{font-weight:700;border-top:2px solid var(--dark);border-bottom:none}
+.st-tbl .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.st-tbl .car{display:inline-block;width:12px;color:#bbb;font-size:10px}
+.st-tbl .arch{font-size:9.5px;color:#aaa;border:1px solid #ddd;border-radius:6px;padding:0 4px;margin-left:4px}
+.st-pbar{display:block;height:3px;background:#eee;border-radius:2px;margin-top:4px;overflow:hidden}
+.st-pbar i{display:block;height:100%;background:#1a2d4a}
+.st-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.st-sort{display:flex;gap:4px}
+.st-sort button{background:#f0eee8;border:none;border-radius:14px;padding:4px 10px;font-size:11px;color:#666;cursor:pointer;font-family:'Sora',sans-serif}
+.st-sort button.on{background:var(--dark);color:white}
+.st-foot{font-size:11px;color:#999;line-height:1.6;padding:0 4px}
+.st-empty{text-align:center;color:#999;font-size:13px;padding:40px 10px}
+@media(max-width:480px){.st-tbl .hide-m{display:none}.st-tbl td,.st-tbl th{padding-left:4px;padding-right:4px}.st-tbl td{font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -246,11 +303,11 @@ tr.entity-row:hover td{background:#333}
 
 <div class="topbar">
   <div class="topbar-r1">
-    <div class="logo">time<em>.</em>sheet <span class="app-ver">v23.11b</span></div>
+    <div class="logo">time<em>.</em>sheet <span class="app-ver">v01.12</span></div>
     <div class="top-btns"><span id="syncBadge" class="sync-badge sync-idle" onclick="if(!getToken())document.getElementById('tokenModal').classList.add('open')">●</span>
       <button class="tbtn" onclick="openManage()">⚙ Gérer</button>
-      <button class="tbtn" onclick="openPdfModal()">↓ PDF</button>
-      <button class="tbtn" onclick="exportCSV()">↓ CSV</button>
+      <button class="tbtn" onclick="openStats()">📊 Stats</button>
+      <button class="tbtn" onclick="openExport()">↓ Export</button>
     </div>
   </div>
   <div class="week-row">
@@ -281,6 +338,34 @@ tr.entity-row:hover td{background:#333}
 <div class="bottom-bar">
   <div class="bb-total"><div class="grand-label">Total semaine</div><div class="grand-total" id="grandTotal">0h</div></div>
   <div class="day-grid" id="dayTotals"></div>
+</div>
+
+<!-- EXPORT SHEET -->
+<div class="overlay" id="exportModal" onclick="closeBg(event,'exportModal')">
+  <div class="sheet">
+    <div class="sheet-title"><span>↓ Exporter</span><button class="sheet-close" onclick="closeModal('exportModal')">✕</button></div>
+    <div class="exp-sub" id="expWeekLabel"></div>
+    <button class="exp-btn" onclick="closeModal('exportModal');exportWeekPDF()"><span class="exp-ico">📄</span><span><strong>Semaine en PDF</strong><small>Grille Lun → Dim avec totaux par entité et par jour</small></span></button>
+    <button class="exp-btn" onclick="closeModal('exportModal');exportCSV()"><span class="exp-ico">📗</span><span><strong>Semaine en CSV (Excel)</strong><small>Accents et décimales lus correctement par Excel</small></span></button>
+    <div class="exp-sep">Sur une période</div>
+    <button class="exp-btn" onclick="closeModal('exportModal');openPdfModal()"><span class="exp-ico">🧾</span><span><strong>Relevé d'heures PDF</strong><small>Par dossier ou par entité, période au choix</small></span></button>
+    <button class="exp-btn" onclick="closeModal('exportModal');openStats()"><span class="exp-ico">📊</span><span><strong>Analyse</strong><small>Moyennes, heures et jours par groupe et par société</small></span></button>
+  </div>
+</div>
+
+<!-- PAGE ANALYSE -->
+<div class="stats-page" id="statsPage">
+  <div class="st-top">
+    <div class="st-r1">
+      <button class="tbtn" onclick="closeStats()">‹ Retour</button>
+      <div class="st-title">time<em>.</em>stats</div>
+      <button class="tbtn" onclick="exportStatsPDF()">↓ PDF</button>
+    </div>
+    <div class="st-chips" id="stPeriods"></div>
+    <div class="st-dates"><input type="date" id="stFrom" onchange="onStatsDates()"><span>→</span><input type="date" id="stTo" onchange="onStatsDates()"></div>
+    <div class="st-chips" id="stEnts"></div>
+  </div>
+  <div class="st-body" id="statsBody"></div>
 </div>
 
 <!-- HOURS MODAL -->
@@ -1761,11 +1846,6 @@ function downloadTemplate() {
 // ═══════════════════════════════════════════════════════════════
 // CSV EXPORT
 // ═══════════════════════════════════════════════════════════════
-function exportCSV() {
-  var days=weekDays(currentMonday), lines=['Entité;Dossier;Sous-dossier;'+DAY_SHORT.join(';')+';Total'];
-  getActive().forEach(function(pid){ var p=projects.find(function(x){return x.id===pid;}); if(!p) return; var co=companies.find(function(c){return c.id===p.cid;}); var vals=days.map(function(_,di){return getH(pid,di)||'';}); lines.push([co?entName(co.eid):'',co?co.name:'',p.name].concat(vals).concat([rowTotal(pid)]).join(';')); });
-  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/csv;charset=utf-8;'})); a.download='timesheet_'+wkKey()+'.csv'; a.click();
-}
 
 // ═══════════════════════════════════════════════════════════════
 // PDF EXPORT
@@ -2070,6 +2150,294 @@ function printHtml(html){
   a.click();
   setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 2000);
   toast('Rapport ouvert — Partager → Imprimer pour le PDF');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// EXPORT : menu + CSV Excel + PDF de la semaine
+// ═══════════════════════════════════════════════════════════════
+function projById(id){ return projects.find(function(p){return p.id===id;}); }
+function weekRangeLabel(monday){
+  var s=monday, e=addDays(monday,6);
+  return 'Semaine '+weekNum(monday)+' · du '+s.toLocaleDateString('fr-BE',{day:'2-digit',month:'2-digit'})+' au '+e.toLocaleDateString('fr-BE',{day:'2-digit',month:'2-digit',year:'numeric'});
+}
+function openExport(){
+  document.getElementById('expWeekLabel').textContent=weekRangeLabel(currentMonday);
+  document.getElementById('exportModal').classList.add('open');
+}
+// Nombre au format Excel belge : virgule décimale, vide si 0
+function csvNum(v,keepZero){ v=Math.round((parseFloat(v)||0)*100)/100; if(!v && !keepZero) return ''; return String(v).replace('.',','); }
+function csvCell(s){ s=String(s==null?'':s); return /[;"\n]/.test(s) ? '"'+s.replace(/"/g,'""')+'"' : s; }
+function exportCSV() {
+  var lines=['Entité;Dossier;Sous-dossier;'+DAY_SHORT.join(';')+';Total'];
+  getActive().forEach(function(pid){
+    var p=projById(pid); if(!p) return; var co=coById(p.cid);
+    var vals=[]; for(var di=0;di<7;di++) vals.push(csvNum(getH(pid,di)));
+    lines.push([csvCell(co?entName(co.eid):''),csvCell(co?co.name:''),csvCell(p.name)].concat(vals).concat([csvNum(rowTotal(pid),true)]).join(';'));
+  });
+  // BOM UTF-8 + CRLF : Excel (Windows/Mac) lit les accents correctement
+  var blob=new Blob(['\uFEFF'+lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8;'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='timesheet_'+wkKey()+'.csv'; document.body.appendChild(a); a.click();
+  setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(a.href); },2000);
+}
+function pdfLogoHtml(){
+  var el=document.getElementById('macoLogo');
+  return el&&el.src ? '<img src="'+el.src+'" style="height:46px" alt="MaCo Advisory">' : '<div style="font-size:18px;font-weight:700;color:#1a2d4a">MaCo Advisory</div>';
+}
+function pdfBaseCss(landscape){
+  return [
+    '*{box-sizing:border-box;margin:0;padding:0}',
+    'body{font-family:Georgia,serif;background:white;color:#1a1a1a;padding:32px 40px}',
+    '.doc{max-width:'+(landscape?'1100':'900')+'px;margin:0 auto}',
+    '.hdr{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:24px;border-bottom:3px solid #1a2d4a;padding-bottom:16px}',
+    '.hdr-r{text-align:right}.ttl{font-size:20px;font-weight:700;color:#1a2d4a;margin-bottom:4px}.per{font-size:13px;color:#666}',
+    'table{width:100%;border-collapse:collapse;font-size:11.5px}',
+    'th{background:#1a2d4a;color:white;padding:7px 8px;text-align:left;font-weight:600;font-size:10.5px}',
+    'th.r,td.r{text-align:right}th.c,td.c{text-align:center}',
+    'td{padding:6px 8px;border-bottom:1px solid #eee;vertical-align:top}',
+    'tr.ent td{background:#e8eef8;font-weight:700;color:#1a2d4a;border-top:2px solid #c0cfe0}',
+    'tr.tot td{background:#1a2d4a;color:white;font-weight:700}',
+    'td.we,th.we{background-color:#f6f6f6}th.we{background:#2e4466}',
+    '.cm{font-size:9.5px;color:#888;font-style:italic;margin-top:2px}',
+    '.dj{font-weight:400;color:#777;font-size:.9em}',
+    '.ftr{margin-top:28px;padding-top:10px;border-top:1px solid #eee;font-size:10px;color:#bbb;display:flex;justify-content:space-between}',
+    '.base{font-size:10px;color:#888;margin-top:8px}',
+    '@media print{@page{size:A4 '+(landscape?'landscape':'portrait')+';margin:1.2cm}body{padding:0}tr{page-break-inside:avoid}}'
+  ].join('\n');
+}
+function pdfFooter(){
+  var now=new Date().toLocaleDateString('fr-BE',{day:'2-digit',month:'long',year:'numeric'});
+  return '<div class="ftr"><span>MaCo Advisory</span><span>G\u00e9n\u00e9r\u00e9 le '+esc(now)+'</span></div>';
+}
+function exportWeekPDF(){
+  var days=weekDays(currentMonday), rows=[];
+  getActive().forEach(function(pid){
+    var p=projById(pid); if(!p) return; var co=coById(p.cid);
+    var vals=[], t=0, cms=[];
+    for(var di=0;di<7;di++){ var v=getH(pid,di); vals.push(v); t+=v; var c=getC(pid,di); if(c) cms.push(DAY_SHORT[di]+' : '+c); }
+    if(t>0||cms.length) rows.push({eid:co?co.eid:'',co:co?co.name:'?',proj:p.name,vals:vals,t:t,cms:cms});
+  });
+  if(!rows.length){ toast('Aucune heure cette semaine'); return; }
+  rows.sort(function(a,b){ return (entIndex(a.eid)-entIndex(b.eid)) || sortByName(a.co,b.co) || sortByName(a.proj,b.proj); });
+  var dayTot=[0,0,0,0,0,0,0], grand=0;
+  rows.forEach(function(r){ r.vals.forEach(function(v,i){ dayTot[i]+=v; }); grand+=r.t; });
+  function n(v){ return v>0 ? fmtNum(v) : ''; }
+  function we(i){ return i>=5?' we':''; }
+  var h=['<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Feuille de temps '+wkKey()+'</title><style>'+pdfBaseCss(true)+'</style></head><body><div class="doc">'];
+  h.push('<div class="hdr">'+pdfLogoHtml()+'<div class="hdr-r"><div class="ttl">Feuille de temps</div><div class="per">'+esc(weekRangeLabel(currentMonday))+'</div></div></div>');
+  h.push('<table><thead><tr><th>Dossier</th><th>Sous-dossier</th>');
+  days.forEach(function(d,i){ h.push('<th class="c'+we(i)+'">'+DAY_SHORT[i]+'<br><span style="font-weight:400;opacity:.8">'+d.toLocaleDateString('fr-BE',{day:'2-digit',month:'2-digit'})+'</span></th>'); });
+  h.push('<th class="r">Total</th></tr></thead><tbody>');
+  var curE=null;
+  rows.forEach(function(r){
+    if(r.eid!==curE){
+      curE=r.eid;
+      var er=rows.filter(function(x){return x.eid===curE;}), et=[0,0,0,0,0,0,0], ett=0;
+      er.forEach(function(x){ x.vals.forEach(function(v,i){ et[i]+=v; }); ett+=x.t; });
+      h.push('<tr class="ent"><td colspan="2">'+esc(entName(curE))+'</td>'+et.map(function(v,i){return '<td class="c'+we(i)+'">'+n(v)+'</td>';}).join('')+'<td class="r">'+fmtNum(ett)+'h</td></tr>');
+    }
+    h.push('<tr><td>'+esc(r.co)+'</td><td>'+esc(r.proj)+(r.cms.length?'<div class="cm">'+r.cms.map(esc).join(' \u00b7 ')+'</div>':'')+'</td>'+r.vals.map(function(v,i){return '<td class="c'+we(i)+'">'+n(v)+'</td>';}).join('')+'<td class="r"><strong>'+fmtNum(r.t)+'</strong></td></tr>');
+  });
+  h.push('<tr class="tot"><td colspan="2">Total</td>'+dayTot.map(function(v){return '<td class="c">'+n(v)+'</td>';}).join('')+'<td class="r">'+fmtNum(grand)+'h</td></tr>');
+  h.push('</tbody></table>');
+  h.push('<div class="base">Total semaine : '+fmtNum(grand)+' h \u2248 '+fmtDays(grand)+' (base 1 jour = '+fmtNum(getHpd())+' h)</div>');
+  h.push(pdfFooter()+'</div><scr'+'ipt>window.onload=function(){window.print();}<'+'/script></body></html>');
+  printHtml(h.join(''));
+}
+
+// ═══════════════════════════════════════════════════════════════
+// PAGE ANALYSE
+// ═══════════════════════════════════════════════════════════════
+var stState={preset:'ytd', eid:'all', sort:'h', open:{}};
+function stPresets(){
+  var now=new Date(), y=now.getFullYear(), m=now.getMonth(), q=Math.floor(m/3)*3;
+  var first=null; Object.keys(hours).forEach(function(k){ if(!first||k<first) first=k; });
+  return [
+    {id:'ytd',label:'Cette année',from:new Date(y,0,1),to:now},
+    {id:'12m',label:'12 mois',from:addDays(now,-364),to:now},
+    {id:'q',label:'Ce trimestre',from:new Date(y,q,1),to:now},
+    {id:'m',label:'Ce mois',from:new Date(y,m,1),to:now},
+    {id:'pm',label:'Mois dern.',from:new Date(y,m-1,1),to:new Date(y,m,0)},
+    {id:'py',label:'Année dern.',from:new Date(y-1,0,1),to:new Date(y-1,11,31)},
+    {id:'all',label:'Tout',from:first?new Date(+first.slice(0,4),+first.slice(5,7)-1,+first.slice(8,10)):new Date(y,0,1),to:now}
+  ];
+}
+function openStats(){
+  document.getElementById('statsPage').classList.add('open');
+  document.body.style.overflow='hidden';
+  setStatsPreset(stState.preset||'ytd');
+}
+function closeStats(){ document.getElementById('statsPage').classList.remove('open'); document.body.style.overflow=''; }
+function setStatsPreset(id){
+  var p=stPresets().find(function(x){return x.id===id;}); if(!p) return;
+  stState.preset=id;
+  document.getElementById('stFrom').value=dateKey(p.from);
+  document.getElementById('stTo').value=dateKey(p.to);
+  renderStats();
+}
+function onStatsDates(){ stState.preset=null; renderStats(); }
+function setStatsEnt(eid){ stState.eid=eid; renderStats(); }
+function setStatsSort(s){ stState.sort=s; renderStats(); }
+function toggleStatsCo(cid){ stState.open[cid]=!stState.open[cid]; renderStats(); }
+function statsRange(){
+  var f=document.getElementById('stFrom').value, t=document.getElementById('stTo').value;
+  if(!f||!t) return null; var a=new Date(f+'T00:00:00'), b=new Date(t+'T00:00:00');
+  return a<=b ? {from:a,to:b} : {from:b,to:a};
+}
+// Agrège toutes les heures de la période (tous dossiers, archivés compris)
+function statsCompute(from,to,eidFilter){
+  var fk=dateKey(from), tk=dateKey(to), today=dateKey(new Date());
+  var S={total:0, byEnt:{}, byCo:{}, byDate:{}, byWeek:{}, dow:[0,0,0,0,0,0,0], dowDates:[{},{},{},{},{},{},{}]};
+  Object.keys(hours).forEach(function(wk){
+    var pr=wk.split('-'); if(pr.length!==3) return;
+    var mon=new Date(+pr[0],+pr[1]-1,+pr[2]);
+    if(dateKey(addDays(mon,6))<fk || wk>tk) return;
+    Object.keys(hours[wk]||{}).forEach(function(pid){
+      var p=projById(pid); if(!p) return; var co=coById(p.cid); if(!co) return;
+      if(eidFilter!=='all' && co.eid!==eidFilter) return;
+      var r=hours[wk][pid]||{};
+      for(var di=0;di<7;di++){
+        var v=parseFloat(r[di]!==undefined?r[di]:r[String(di)])||0; if(v<=0) continue;
+        var dk=dateKey(addDays(mon,di)); if(dk<fk||dk>tk) continue;
+        S.total+=v;
+        var E=S.byEnt[co.eid]||(S.byEnt[co.eid]={h:0,dates:{},weeks:{}});
+        E.h+=v; E.dates[dk]=1; E.weeks[wk]=1;
+        var C=S.byCo[co.id]||(S.byCo[co.id]={h:0,dates:{},weeks:{},last:'',projs:{}});
+        C.h+=v; C.dates[dk]=1; C.weeks[wk]=1; if(dk>C.last) C.last=dk;
+        var P=C.projs[pid]||(C.projs[pid]={h:0,dates:{}}); P.h+=v; P.dates[dk]=1;
+        S.byDate[dk]=(S.byDate[dk]||0)+v;
+        S.byWeek[wk]=(S.byWeek[wk]||0)+v;
+        S.dow[di]+=v; S.dowDates[di][dk]=1;
+      }
+    });
+  });
+  // Semaines calendaires de la période (jusqu'à aujourd'hui au plus tard)
+  var end=tk<today?to:new Date(), weeks=[];
+  for(var m=getMonday(from); m<=end; m=addDays(m,7)) weeks.push(dateKey(m));
+  S.calWeeks=weeks; S.nCal=Math.max(1,weeks.length);
+  S.workedWeeks=Object.keys(S.byWeek).filter(function(k){return S.byWeek[k]>0;}).length;
+  S.daysWorked=Object.keys(S.byDate).length;
+  var best=null; Object.keys(S.byWeek).forEach(function(k){ if(!best||S.byWeek[k]>S.byWeek[best]) best=k; }); S.bestWeek=best;
+  return S;
+}
+function nKeys(o){ return Object.keys(o||{}).length; }
+function fmtH(v){ return fmtNum(v)+'h'; }
+function frDate(dk){ return dk ? dk.split('-').reverse().join('/') : '\u2014'; }
+// Barres SVG (évolution hebdo / mensuelle) avec ligne de moyenne
+function statsBarsSvg(items,avg,opts){
+  opts=opts||{}; var W=opts.W||680,H=opts.H||190,pl=30,pr=8,pt=12,pb=26;
+  var max=Math.max(avg||0, items.reduce(function(m,i){return Math.max(m,i.v);},0), 1);
+  var step=max>60?20:(max>24?10:(max>8?4:2)); var top=Math.ceil(max/step)*step;
+  var cw=(W-pl-pr)/Math.max(1,items.length), bw=Math.max(2,Math.min(28,cw*0.7));
+  var bar=opts.color||'#1a2d4a', s=['<svg class="st-svg" viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" font-family="JetBrains Mono,monospace">'];
+  for(var g=0; g<=top; g+=step){ var y=pt+(H-pt-pb)*(1-g/top); s.push('<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y+'" y2="'+y+'" stroke="#eee"/><text x="'+(pl-5)+'" y="'+(y+3)+'" font-size="9" fill="#aaa" text-anchor="end">'+g+'</text>'); }
+  var every=Math.max(1,Math.ceil(items.length/14));
+  items.forEach(function(it,i){
+    var x=pl+cw*i+(cw-bw)/2, bh=(H-pt-pb)*(it.v/top), y=H-pb-bh;
+    s.push('<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(0,bh).toFixed(1)+'" rx="2" fill="'+(it.v>0?bar:'#ddd')+'"><title>'+esc(it.tip||it.label)+' : '+fmtNum(it.v)+' h</title></rect>');
+    if(i%every===0) s.push('<text x="'+(pl+cw*i+cw/2).toFixed(1)+'" y="'+(H-pb+13)+'" font-size="9" fill="#999" text-anchor="middle">'+esc(it.label)+'</text>');
+  });
+  if(avg>0){ var ya=pt+(H-pt-pb)*(1-avg/top); s.push('<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+ya+'" y2="'+ya+'" stroke="#f0a83a" stroke-width="2" stroke-dasharray="6 4"/><text x="'+(W-pr)+'" y="'+(ya-4)+'" font-size="10" fill="#c7811a" text-anchor="end">moy. '+fmtNum(avg)+' h</text>'); }
+  s.push('</svg>'); return s.join('');
+}
+function statsTrendItems(S){
+  var wk=S.calWeeks;
+  if(wk.length<=60) return {title:'Heures par semaine', items:wk.map(function(k){ var p=k.split('-'), d=new Date(+p[0],+p[1]-1,+p[2]); return {label:'S'+weekNum(d), tip:'Semaine '+weekNum(d)+' ('+frDate(k)+')', v:S.byWeek[k]||0}; }), avg:S.total/S.nCal};
+  var mo={}, order=[]; Object.keys(S.byDate).forEach(function(dk){ var k=dk.slice(0,7); mo[k]=(mo[k]||0)+S.byDate[dk]; });
+  wk.forEach(function(k){ var mk=k.slice(0,7); if(order.indexOf(mk)<0) order.push(mk); });
+  var tot=order.reduce(function(t,k){return t+(mo[k]||0);},0);
+  return {title:'Heures par mois', items:order.map(function(k){ var d=new Date(+k.slice(0,4),+k.slice(5,7)-1,1); return {label:d.toLocaleDateString('fr-BE',{month:'short'}).replace('.',''), tip:d.toLocaleDateString('fr-BE',{month:'long',year:'numeric'}), v:mo[k]||0}; }), avg:tot/Math.max(1,order.length)};
+}
+// Lignes du tableau par société, groupées par entité et triées
+function statsCoRows(S){
+  var ents=Object.keys(S.byEnt).sort(function(a,b){ return S.byEnt[b].h-S.byEnt[a].h || entIndex(a)-entIndex(b); });
+  return ents.map(function(eid){
+    var cos=companies.filter(function(c){return c.eid===eid && S.byCo[c.id];});
+    cos.sort(function(a,b){
+      var A=S.byCo[a.id], B=S.byCo[b.id];
+      if(stState.sort==='az') return sortByName(a.name,b.name);
+      if(stState.sort==='d') return nKeys(B.dates)-nKeys(A.dates) || B.h-A.h;
+      if(stState.sort==='last') return (B.last>A.last?1:B.last<A.last?-1:0);
+      return B.h-A.h;
+    });
+    return {eid:eid, cos:cos};
+  });
+}
+function renderStats(){
+  var pres=stPresets();
+  document.getElementById('stPeriods').innerHTML=pres.map(function(p){ return '<button class="st-chip'+(stState.preset===p.id?' on':'')+'" onclick="setStatsPreset(\''+p.id+'\')">'+p.label+'</button>'; }).join('');
+  var used=entities.filter(function(e){ return companies.some(function(c){return c.eid===e.id;}); });
+  if(stState.eid!=='all' && !used.some(function(e){return e.id===stState.eid;})) stState.eid='all';
+  document.getElementById('stEnts').innerHTML='<button class="st-chip'+(stState.eid==='all'?' on':'')+'" onclick="setStatsEnt(\'all\')">Tous les groupes</button>'+used.map(function(e){ return '<button class="st-chip'+(stState.eid===e.id?' on':'')+'" onclick="setStatsEnt(\''+e.id+'\')">'+esc(e.name)+'</button>'; }).join('');
+  var body=document.getElementById('statsBody'), r=statsRange();
+  if(!r){ body.innerHTML='<div class="st-empty">Choisis une période.</div>'; return; }
+  var S=statsCompute(r.from,r.to,stState.eid);
+  if(!S.total){ body.innerHTML='<div class="st-empty">Aucune heure encodée sur cette période.</div>'; return; }
+  var hpd=getHpd(), h=[];
+  var avgWorked=S.total/Math.max(1,S.workedWeeks), avgCal=S.total/S.nCal;
+  // KPIs
+  h.push('<div class="st-kpis">');
+  h.push('<div class="st-kpi"><div class="k-l">Heures totales</div><div class="k-v">'+fmtNum(S.total)+'<small>h</small></div><div class="k-s">\u2248 '+fmtDays(S.total)+' (1 j = '+fmtNum(hpd)+' h)</div></div>');
+  h.push('<div class="st-kpi"><div class="k-l">Moyenne / semaine</div><div class="k-v">'+fmtNum(avgWorked)+'<small>h</small></div><div class="k-s">sur '+S.workedWeeks+' sem. prestée'+(S.workedWeeks>1?'s':'')+'<br>'+fmtNum(avgCal)+' h sur '+S.nCal+' sem. calendaires</div></div>');
+  h.push('<div class="st-kpi"><div class="k-l">Jours prestés</div><div class="k-v">'+S.daysWorked+'<small>j</small></div><div class="k-s">'+fmtNum(S.total/S.daysWorked)+' h en moyenne par jour presté</div></div>');
+  var bw=S.bestWeek, bwd=bw?new Date(+bw.slice(0,4),+bw.slice(5,7)-1,+bw.slice(8,10)):null;
+  h.push('<div class="st-kpi"><div class="k-l">Semaine record</div><div class="k-v">'+fmtNum(S.byWeek[bw]||0)+'<small>h</small></div><div class="k-s">'+(bwd?'S'+weekNum(bwd)+' \u00b7 '+frDate(bw):'')+'</div></div>');
+  h.push('</div>');
+  // Évolution
+  var T=statsTrendItems(S);
+  h.push('<div class="st-card"><h3>'+T.title+'<span class="h-note">ligne = moyenne calendaire</span></h3>'+statsBarsSvg(T.items,T.avg,{W:Math.round(Math.min(680,Math.max(320,window.innerWidth-60))),H:window.innerWidth<520?170:190})+'</div>');
+  // Par groupe
+  var ents=Object.keys(S.byEnt).sort(function(a,b){return S.byEnt[b].h-S.byEnt[a].h;});
+  h.push('<div class="st-card"><h3>Par groupe</h3><div class="st-scroll"><table class="st-tbl"><thead><tr><th>Groupe</th><th>Heures</th><th class="hide-m">%</th><th>J. éq.</th><th>J. prestés</th><th>h/sem.</th></tr></thead><tbody>');
+  ents.forEach(function(eid){ var E=S.byEnt[eid], e=entById(eid)||{}, pc=E.h/S.total*100;
+    h.push('<tr><td><span class="dot" style="background:'+esc(e.color||'#999')+'"></span>'+esc(entName(eid))+'<span class="st-pbar"><i style="width:'+pc.toFixed(1)+'%"></i></span></td><td>'+fmtH(E.h)+'</td><td class="hide-m">'+fmtNum(pc)+'%</td><td>'+fmtNum(E.h/hpd)+'</td><td>'+nKeys(E.dates)+'</td><td>'+fmtNum(E.h/S.nCal)+'</td></tr>');
+  });
+  h.push('<tr class="tot"><td>Total</td><td>'+fmtH(S.total)+'</td><td class="hide-m">100%</td><td>'+fmtNum(S.total/hpd)+'</td><td>'+S.daysWorked+'</td><td>'+fmtNum(avgCal)+'</td></tr>');
+  h.push('</tbody></table></div></div>');
+  // Par société
+  var srt=[['h','Heures'],['d','Jours'],['last','Récent'],['az','A→Z']];
+  h.push('<div class="st-card"><h3><span>Par société / client</span><span class="st-sort">'+srt.map(function(x){return '<button class="'+(stState.sort===x[0]?'on':'')+'" onclick="setStatsSort(\''+x[0]+'\')">'+x[1]+'</button>';}).join('')+'</span></h3>');
+  h.push('<div class="st-scroll"><table class="st-tbl"><thead><tr><th>Société</th><th>Heures</th><th class="hide-m">%</th><th>J. éq.</th><th>J. prestés</th><th class="hide-m">Dernière</th></tr></thead><tbody>');
+  statsCoRows(S).forEach(function(g){
+    var E=S.byEnt[g.eid];
+    h.push('<tr class="ent"><td>'+esc(entName(g.eid))+'</td><td>'+fmtH(E.h)+'</td><td class="hide-m">'+fmtNum(E.h/S.total*100)+'%</td><td>'+fmtNum(E.h/hpd)+'</td><td>'+nKeys(E.dates)+'</td><td class="hide-m"></td></tr>');
+    g.cos.forEach(function(c){
+      var C=S.byCo[c.id], op=!!stState.open[c.id], pids=Object.keys(C.projs), multi=pids.length>1||(pids.length===1&&normName((projById(pids[0])||{}).name)!=='general');
+      h.push('<tr class="co" onclick="toggleStatsCo(\''+c.id+'\')"><td><span class="car">'+(multi?(op?'▾':'▸'):'')+'</span><span class="dot" style="background:'+esc(c.color||'#999')+'"></span>'+esc(c.name)+(c.archived?'<span class="arch">archivé</span>':'')+'</td><td>'+fmtH(C.h)+'</td><td class="hide-m">'+fmtNum(C.h/S.total*100)+'%</td><td>'+fmtNum(C.h/hpd)+'</td><td>'+nKeys(C.dates)+'</td><td class="hide-m">'+frDate(C.last)+'</td></tr>');
+      if(op && multi) pids.sort(function(a,b){return C.projs[b].h-C.projs[a].h;}).forEach(function(pid){ var P=C.projs[pid];
+        h.push('<tr class="sub"><td>'+esc((projById(pid)||{}).name||'?')+'</td><td>'+fmtH(P.h)+'</td><td class="hide-m">'+fmtNum(P.h/S.total*100)+'%</td><td>'+fmtNum(P.h/hpd)+'</td><td>'+nKeys(P.dates)+'</td><td class="hide-m"></td></tr>');
+      });
+    });
+  });
+  h.push('</tbody></table></div></div>');
+  // Jours de la semaine
+  h.push('<div class="st-card"><h3>Par jour de la semaine<span class="h-note">moyenne quand presté</span></h3><div class="st-scroll"><table class="st-tbl"><thead><tr><th>Jour</th><th>Heures</th><th>Jours prestés</th><th>Moy. / jour</th></tr></thead><tbody>');
+  DAY_SHORT.forEach(function(d,i){ var nd=nKeys(S.dowDates[i]); h.push('<tr><td>'+d+'<span class="st-pbar"><i style="width:'+(S.dow[i]/S.total*100).toFixed(1)+'%"></i></span></td><td>'+fmtH(S.dow[i])+'</td><td>'+nd+'</td><td>'+(nd?fmtH(S.dow[i]/nd):'\u2014')+'</td></tr>'); });
+  h.push('</tbody></table></div></div>');
+  h.push('<div class="st-foot"><strong>Jours éq.</strong> = heures ÷ '+fmtNum(hpd)+' h (réglable dans l\'export PDF). <strong>Jours prestés</strong> = nombre de dates différentes avec des heures : une journée partagée entre deux clients compte pour chacun, donc la somme par client dépasse le total. <strong>Moyenne / semaine</strong> : sur les semaines où tu as encodé des heures ; la moyenne calendaire compte aussi les semaines vides (congés). <strong>h / sem.</strong> par groupe = heures ÷ semaines calendaires de la période.</div>');
+  body.innerHTML=h.join('');
+}
+function exportStatsPDF(){
+  var r=statsRange(); if(!r) return;
+  var S=statsCompute(r.from,r.to,stState.eid); if(!S.total){ toast('Aucune heure sur cette période'); return; }
+  var hpd=getHpd(), avgCal=S.total/S.nCal, T=statsTrendItems(S);
+  var per=r.from.toLocaleDateString('fr-BE',{day:'2-digit',month:'long',year:'numeric'})+' \u2013 '+r.to.toLocaleDateString('fr-BE',{day:'2-digit',month:'long',year:'numeric'});
+  var css=pdfBaseCss(false)+'\n.kp{display:flex;gap:10px;margin-bottom:20px}.kp div{flex:1;background:#f0f4fa;border-left:4px solid #1a2d4a;padding:10px 12px;border-radius:4px}.kp b{display:block;font-size:18px;color:#1a2d4a}.kp span{font-size:10px;color:#666}h2{font-size:14px;color:#1a2d4a;margin:18px 0 8px}td.in{padding-left:22px;color:#555}';
+  var h=['<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Analyse des heures</title><style>'+css+'</style></head><body><div class="doc">'];
+  h.push('<div class="hdr">'+pdfLogoHtml()+'<div class="hdr-r"><div class="ttl">Analyse des heures prest\u00e9es</div><div class="per">'+esc(per)+'</div>'+(stState.eid!=='all'?'<div style="font-size:13px;color:#1a2d4a;font-weight:600;margin-top:6px">'+esc(entName(stState.eid))+'</div>':'')+'</div></div>');
+  h.push('<div class="kp"><div><b>'+fmtNum(S.total)+' h</b><span>Heures totales \u00b7 '+fmtDays(S.total)+'</span></div><div><b>'+fmtNum(S.total/Math.max(1,S.workedWeeks))+' h</b><span>Moy. / semaine prest\u00e9e ('+S.workedWeeks+')<br>'+fmtNum(avgCal)+' h / sem. calendaire</span></div><div><b>'+S.daysWorked+' j</b><span>Jours prest\u00e9s \u00b7 '+fmtNum(S.total/S.daysWorked)+' h / jour</span></div></div>');
+  h.push('<h2>'+T.title+'</h2>'+statsBarsSvg(T.items,T.avg).replace('class="st-svg"','style="width:100%;height:auto"'));
+  h.push('<h2>Par groupe</h2><table><thead><tr><th>Groupe</th><th class="r">Heures</th><th class="r">%</th><th class="r">Jours \u00e9q.</th><th class="r">Jours prest\u00e9s</th><th class="r">h / sem.</th></tr></thead><tbody>');
+  Object.keys(S.byEnt).sort(function(a,b){return S.byEnt[b].h-S.byEnt[a].h;}).forEach(function(eid){ var E=S.byEnt[eid]; h.push('<tr><td>'+esc(entName(eid))+'</td><td class="r">'+fmtNum(E.h)+'</td><td class="r">'+fmtNum(E.h/S.total*100)+'%</td><td class="r">'+fmtNum(E.h/hpd)+'</td><td class="r">'+nKeys(E.dates)+'</td><td class="r">'+fmtNum(E.h/S.nCal)+'</td></tr>'); });
+  h.push('<tr class="tot"><td>Total</td><td class="r">'+fmtNum(S.total)+'</td><td class="r">100%</td><td class="r">'+fmtNum(S.total/hpd)+'</td><td class="r">'+S.daysWorked+'</td><td class="r">'+fmtNum(avgCal)+'</td></tr></tbody></table>');
+  h.push('<h2>Par soci\u00e9t\u00e9 / client</h2><table><thead><tr><th>Soci\u00e9t\u00e9</th><th class="r">Heures</th><th class="r">%</th><th class="r">Jours \u00e9q.</th><th class="r">Jours prest\u00e9s</th><th class="r">Derni\u00e8re</th></tr></thead><tbody>');
+  statsCoRows(S).forEach(function(g){ var E=S.byEnt[g.eid];
+    h.push('<tr class="ent"><td>'+esc(entName(g.eid))+'</td><td class="r">'+fmtNum(E.h)+'</td><td class="r">'+fmtNum(E.h/S.total*100)+'%</td><td class="r">'+fmtNum(E.h/hpd)+'</td><td class="r">'+nKeys(E.dates)+'</td><td></td></tr>');
+    g.cos.forEach(function(c){ var C=S.byCo[c.id]; h.push('<tr><td class="in">'+esc(c.name)+'</td><td class="r">'+fmtNum(C.h)+'</td><td class="r">'+fmtNum(C.h/S.total*100)+'%</td><td class="r">'+fmtNum(C.h/hpd)+'</td><td class="r">'+nKeys(C.dates)+'</td><td class="r">'+frDate(C.last)+'</td></tr>'); });
+  });
+  h.push('</tbody></table>');
+  h.push('<div class="base">Jours \u00e9q. = heures \u00f7 '+fmtNum(hpd)+' h. Jours prest\u00e9s = dates distinctes avec heures (une journ\u00e9e partag\u00e9e compte pour chaque client).</div>');
+  h.push(pdfFooter()+'</div><scr'+'ipt>window.onload=function(){window.print();}<'+'/script></body></html>');
+  printHtml(h.join(''));
 }
 
 // ═══════════════════════════════════════════════════════════════
