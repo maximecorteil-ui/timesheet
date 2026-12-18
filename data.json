@@ -190,6 +190,12 @@
       "name": "Barchon Trailer Services",
       "color": "#f0a83a",
       "eid": "emyjbsz"
+    },
+    {
+      "id": "32g4tl",
+      "name": "Mersch",
+      "color": "#6a8af7",
+      "eid": "emyjbsz"
     }
   ],
   "projects": [
@@ -346,6 +352,11 @@
     {
       "id": "yvjtwi",
       "cid": "qdszrc",
+      "name": "Général"
+    },
+    {
+      "id": "7f963l",
+      "cid": "32g4tl",
       "name": "Général"
     }
   ],
@@ -1282,7 +1293,8 @@
       "8udep5",
       "6trgjc",
       "yvjtwi",
-      "k0ceic"
+      "k0ceic",
+      "7f963l"
     ]
   },
   "hours": {
@@ -2919,5 +2931,5 @@
       }
     }
   },
-  "savedAt": "2026-12-18T12:39:16.949Z"
+  "savedAt": "2026-12-18T12:39:52.867Z"
 }
